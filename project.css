@@ -1,0 +1,127 @@
+/* Import Poppins font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 0;
+  padding: 30px;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.container {
+  background: #fff;
+  color: #333;
+  width: 100%;
+  max-width: 480px;
+  border-radius: 15px;
+  padding: 30px 25px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #5a2a83;
+}
+
+form {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+  justify-content: center;
+}
+
+input[type='text'],
+input[type='date'],
+input[type='time'] {
+  flex: 1 1 120px;
+  padding: 12px 15px;
+  border: 2px solid #764ba2;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input[type='text']:focus,
+input[type='date']:focus,
+input[type='time']:focus {
+  border-color: #667eea;
+}
+
+button {
+  background: #764ba2;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  flex-shrink: 0;
+}
+
+button:hover {
+  background: #5a2a83;
+}
+
+h2 {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #5a2a83;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+li {
+  background: #e4dff7;
+  border-left: 8px solid #764ba2;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  position: relative;
+  font-weight: 500;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(118, 75, 162, 0.3);
+}
+
+li span {
+  flex-grow: 1;
+}
+
+button.delete-btn {
+  background: #e04e4e;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-left: 20px;
+}
+
+button.delete-btn:hover {
+  background: #b73737;
+}
